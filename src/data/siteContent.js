@@ -24,8 +24,13 @@ export const siteContent = {
       alt: "Osiriame Obalabi O. Edeipo at an event",
     },
     {
-      image: "/images/politician3.jpg",
+      image: "/images/IMG_20261109_103754_694.jpg",
       caption: "A Journey of Purpose",
+      alt: "Professional photograph of Osiriame Obalabi O. Edeipo",
+    },
+    {
+      image: "/images/IMG_20261109_103752_651.jpg",
+      caption: "A Positive Example",
       alt: "Professional photograph of Osiriame Obalabi O. Edeipo",
     },
   ],
