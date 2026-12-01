@@ -2,14 +2,14 @@
 
 :root {
   font-family: 'DM Sans', sans-serif;
-  color: #111111;
+  color: #123D32;
   background: #ffffff;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --black: #111111;
+  --black: #123D32;
   --black-light: #1f1e1e;
   --gold: #c9a45c;
   --white: #ffffff;
