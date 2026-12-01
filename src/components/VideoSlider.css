@@ -1,7 +1,7 @@
 .video-slider {
   width: 100%;
   padding: 30px 20px;
-  background: #111111;
+  background: #123D32;
 }
 
 .video-slider-container {
@@ -73,7 +73,7 @@
 .video-autoplay-notice button,
 .video-error button {
   background: #d7a24a;
-  color: #111111;
+  color: #123D32;
   padding: 12px 24px;
   border: none;
   border-radius: 5px;
