@@ -10,6 +10,7 @@ import { siteContent } from "./data/siteContent";
 
 import "./App.css";
 
+alert("Please make the video fullscreen to unmute it. Enjoy!");
 function Home() {
   return (
     <>
